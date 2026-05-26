@@ -1,0 +1,111 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #111;
+    color: white;
+    padding: 40px;
+}
+
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px 40px 40px 40px;
+}
+
+.navBar h1{
+    font-size: 3.2rem;
+    font-weight: 900;
+}
+
+.lista ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    
+}
+
+.lista ul a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.5s;
+    font-weight: 600;
+}
+
+.lista ul a:hover{
+    transform: scale(1.2);
+}
+
+.formulario{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.formulario input{
+    width: 500px;
+    height: 50px;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+}
+
+.formulario button{
+    width: 100px;
+    height: 50px;
+    border: none;
+    color: black;
+    background: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.formulario button:hover{
+    transition: 0.5s;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.lista-mangas{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 50px;
+}
+
+.card{
+    background-color: #1d1d1d;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+    height: 450px;
+}
+
+.card h2{
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card p{
+    margin-top: 5px;
+    color: #aaa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
